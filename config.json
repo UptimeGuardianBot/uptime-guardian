@@ -1,0 +1,16 @@
+{
+  "check_interval_seconds": 60,
+  "request_timeout_seconds": 10,
+  "websites": [
+    {
+      "name": "Google",
+      "url": "https://www.google.com",
+      "expected_status": 200
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com",
+      "expected_status": 200
+    }
+  ]
+}
